@@ -2,7 +2,7 @@
 
 > **Play with maths first. Understanding follows.** — [coolmaths.ai](https://coolmaths.ai/)
 
-This repository holds the plain-Markdown rules and **"Look for the math"** explanations for the interactive puzzles, geometric constructions, and visual proofs on [coolmaths.ai](https://coolmaths.ai/).
+This repository holds the markdown files for **"Look for the math"** explanations for the interactive puzzles, geometric constructions, and visual proofs on [coolmaths.ai](https://coolmaths.ai/).
 Every puzzle at `https://coolmaths.ai/games/<slug>/` corresponds to `concepts/<slug>.md` in this repository.
 
 For example:
