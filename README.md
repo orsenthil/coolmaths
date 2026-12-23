@@ -8,12 +8,12 @@ There is no JavaScript, HTML, or app infrastructure here — just clear mathemat
 
 ## Finding a puzzle's explanation
 
-Every puzzle at `https://coolmaths.ai/games/<slug>/` corresponds to `<slug>.md` in this repository.
+Every puzzle at `https://coolmaths.ai/games/<slug>/` corresponds to `concepts/<slug>.md` in this repository.
 
 For example:
-- [Hex 7](https://coolmaths.ai/games/hex7/) → [`hex7.md`](hex7.md)
-- [Tower of Hanoi](https://coolmaths.ai/games/hanoi/) → [`hanoi.md`](hanoi.md)
-- [Coins in a Row](https://coolmaths.ai/games/coins/) → [`coins.md`](coins.md)
+- [Hex 7](https://coolmaths.ai/games/hex7/) → [`concepts/hex7.md`](concepts/hex7.md)
+- [Tower of Hanoi](https://coolmaths.ai/games/hanoi/) → [`concepts/hanoi.md`](concepts/hanoi.md)
+- [Coins in a Row](https://coolmaths.ai/games/coins/) → [`concepts/coins.md`](concepts/coins.md)
 
 ## File format
 
@@ -53,7 +53,7 @@ Optional suggestion for something the player can try on the board.
 
 ## Contributing
 
-1. Find `<slug>.md` (or click the pencil icon in GitHub's web editor).
+1. Find `concepts/<slug>.md` (or click the pencil icon in GitHub's web editor).
 2. Make the explanation clearer, deeper, or more accurate.
 3. Open a pull request — no local build or coding tools required.
 
