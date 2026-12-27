@@ -1,0 +1,33 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coolmaths",
+  "version": "1.0.0",
+  "description": "Interactive Socratic math tutor backed by 1,276 browser puzzles and runnable game logic from coolmaths.ai.",
+  "author": {
+    "name": "Senthil Kumaran",
+    "url": "https://coolmaths.ai/"
+  },
+  "homepage": "https://coolmaths.ai/ai-tutor/",
+  "repository": "https://github.com/orsenthil/coolmaths",
+  "license": "MIT",
+  "skills": "./skills/",
+  "mcpServers": "./mcp.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CoolMaths",
+        "shortDescription": "Socratic math puzzle tutor",
+        "longDescription": "Play and learn from 1,276 interactive math puzzles on coolmaths.ai. CoolMaths grounds every hint and explanation in the site's own rules, mathematical proofs, runnable game logic, and your live board position.",
+        "developerName": "Senthil Kumaran",
+        "category": "Education",
+        "capabilities": ["Interactive"],
+        "defaultPrompt": [
+          "Let's play Coins in a Row — ask me questions and don't spoil the strategy.",
+          "Give me a gentle hint for the puzzle on my screen right now.",
+          "Quiz me on parity using puzzles I haven't solved yet."
+        ],
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
