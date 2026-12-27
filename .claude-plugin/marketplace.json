@@ -1,0 +1,18 @@
+{
+  "name": "coolmaths",
+  "owner": {
+    "name": "Senthil Kumaran",
+    "url": "https://coolmaths.ai/"
+  },
+  "metadata": {
+    "description": "Official Claude plugins for coolmaths.ai — interactive math puzzles and Socratic tutoring."
+  },
+  "plugins": [
+    {
+      "name": "coolmaths",
+      "source": "./claude-plugin",
+      "description": "Interactive Socratic math tutor backed by 1,276 browser puzzles and runnable game logic from coolmaths.ai.",
+      "version": "1.0.0"
+    }
+  ]
+}

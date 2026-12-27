@@ -16,6 +16,14 @@ For example:
 2. Make the explanation clearer, deeper, or more accurate.
 3. Open a pull request — no local build or coding tools required.
 
+## Claude Plugin
+
+This repository also hosts the official Claude plugin for the [coolmaths.ai AI Tutor](https://coolmaths.ai/ai-tutor/) in [`claude-plugin/`](claude-plugin/). Install it in Claude Code with:
+
+```text
+/plugin install coolmaths --marketplace orsenthil/coolmaths
+```
+
 ## Credits
 
 Many puzzles are inspired by Alexander Bogomolny's [cut-the-knot.org](https://www.cut-the-knot.org/), alongside original interactive topic paths (RSA cryptography, lattice problems, the Riemann Hypothesis, Black-Scholes, unit-distance geometry, and complexity).

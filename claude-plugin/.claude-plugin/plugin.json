@@ -1,0 +1,23 @@
+{
+  "name": "coolmaths",
+  "version": "1.0.0",
+  "description": "Interactive Socratic math tutor backed by 1,276 browser puzzles and runnable game logic from coolmaths.ai.",
+  "author": {
+    "name": "Senthil Kumaran",
+    "url": "https://coolmaths.ai/"
+  },
+  "homepage": "https://coolmaths.ai/ai-tutor/",
+  "repository": "https://github.com/orsenthil/coolmaths",
+  "privacyPolicyUrl": "https://coolmaths.ai/privacy/",
+  "icon": "./.claude-plugin/icon.png",
+  "license": "MIT",
+  "keywords": [
+    "math",
+    "maths",
+    "puzzles",
+    "tutor",
+    "education",
+    "socratic",
+    "mcp"
+  ]
+}
