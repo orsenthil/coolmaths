@@ -7,7 +7,9 @@
       "extensions": {
         "com.openai": {
           "auth": {
-            "type": "oauth"
+            "type": "oauth",
+            "authorizationUrl": "https://tutor.coolmaths.ai/authorize",
+            "tokenUrl": "https://tutor.coolmaths.ai/token"
           }
         }
       }
