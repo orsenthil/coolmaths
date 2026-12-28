@@ -42,10 +42,10 @@
               "expected_behavior": "Finds the Coins in a Row puzzle, summarizes its rules with the coolmaths.ai link, and asks the learner to try playing before revealing the parity strategy."
             },
             {
-              "description": "Compute a verified puzzle solution using runnable game logic",
-              "prompt": "Using coolmaths, solve the 7-minute and 11-minute hourglass puzzle for a 15-minute target.",
-              "tools_triggered": "list_actions, run_game_logic",
-              "expected_behavior": "Calls run_game_logic('hourglass', 'solve', {a: 7, b: 11, target: 15}) and reports the exact 3-flip, 22-minute solution computed by the game's core."
+              "description": "Browse puzzles by concept tag",
+              "prompt": "List coolmaths puzzles that teach game strategy or invariants.",
+              "tools_triggered": "list_games",
+              "expected_behavior": "Lists matching puzzles from the coolmaths catalogue with their titles, blurbs, difficulty levels, and links to play."
             },
             {
               "description": "Coach the signed-in player from their live board position",

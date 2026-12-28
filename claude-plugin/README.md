@@ -13,10 +13,10 @@ In Claude Code:
 ## What's Included
 
 - **MCP Server (`coolmaths`)**: Connects over Streamable HTTP with OAuth 2.1 to `https://tutor.coolmaths.ai/mcp/me`.
-  - **Public tools**: `search`, `list_games`, `get_game`, `explain_concept`, `list_actions`, `run_game_logic`
+  - **Public tools**: `search`, `list_games`, `get_game`, `explain_concept`
   - **Personal tools** (signed-in players): `my_position`, `my_progress`, `recommend_next`
   - **Prompts**: `tutor`, `quiz_me`, `coach_me`
-- **Skill (`coolmaths-tutor`)**: Guides Claude to tutor Socratically, ground explanations in the site's material, and verify moves with `run_game_logic`.
+- **Skill (`coolmaths-tutor`)**: Guides Claude to tutor Socratically, ground explanations in the site's material, and coach from live board analysis.
 
 ## Authentication
 
