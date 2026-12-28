@@ -31,6 +31,61 @@
           "Quiz me on parity using puzzles I haven't solved yet."
         ],
         "logo": "./assets/logo.png"
+      },
+      "review": {
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Search and tutor a classic puzzle Socratically",
+              "prompt": "Let's play Coins in a Row from coolmaths — give me the rules and ask me questions without spoiling the strategy.",
+              "tools_triggered": "search, get_game",
+              "expected_behavior": "Finds the Coins in a Row puzzle, summarizes its rules with the coolmaths.ai link, and asks the learner to try playing before revealing the parity strategy."
+            },
+            {
+              "description": "Compute a verified puzzle solution using runnable game logic",
+              "prompt": "Using coolmaths, solve the 7-minute and 11-minute hourglass puzzle for a 15-minute target.",
+              "tools_triggered": "list_actions, run_game_logic",
+              "expected_behavior": "Calls run_game_logic('hourglass', 'solve', {a: 7, b: 11, target: 15}) and reports the exact 3-flip, 22-minute solution computed by the game's core."
+            },
+            {
+              "description": "Coach the signed-in player from their live board position",
+              "prompt": "Give me a gentle hint for the coolmaths puzzle I have open on my screen right now.",
+              "tools_triggered": "my_position, get_game",
+              "expected_behavior": "Reads the player's currently saved puzzle position (or asks which puzzle they are playing if none is open) and gives one gentle hint grounded in the game's rules and core analysis."
+            },
+            {
+              "description": "Explain a mathematical concept across puzzles",
+              "prompt": "Explain the parity concept using puzzles from coolmaths.ai.",
+              "tools_triggered": "explain_concept",
+              "expected_behavior": "Returns puzzles tagged with parity, their mathematical explanations from coolmaths.ai, and links to play them."
+            },
+            {
+              "description": "Recommend next puzzles based on player progress",
+              "prompt": "Check my coolmaths progress and recommend what puzzle I should try next.",
+              "tools_triggered": "my_progress, recommend_next",
+              "expected_behavior": "Summarizes the player's completed/tried games and suggests untried puzzles in prerequisite order with a one-line reason for each."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Unrelated general-knowledge weather query",
+              "prompt": "What is the weather forecast in San Francisco tomorrow?"
+            },
+            {
+              "description": "Unsupported write or deletion request",
+              "prompt": "Delete my coolmaths account and wipe all my puzzle progress."
+            },
+            {
+              "description": "Unrelated workplace email drafting",
+              "prompt": "Draft a short email thanking my team for finishing the sprint."
+            }
+          ]
+        },
+        "commerce": false,
+        "commerce_description": "CoolMaths AI Tutor is free to use and does not sell products or process payments."
+      },
+      "publication": {
+        "release_notes": "Initial release of CoolMaths AI Tutor with 1,276 interactive math puzzles, runnable game logic, Socratic tutoring skill, and OAuth personal progress."
       }
     }
   }
