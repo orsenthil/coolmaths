@@ -19,7 +19,7 @@
         "shortDescription": "Socratic math puzzle tutor",
         "longDescription": "Play and learn from 1,276 interactive math puzzles on coolmaths.ai. CoolMaths grounds every hint and explanation in the site's own rules, mathematical proofs, runnable game logic, and your live board position.",
         "developerName": "Senthil Kumaran",
-        "category": "Productivity",
+        "category": "Education & Research",
         "capabilities": ["Interactive"],
         "websiteURL": "https://coolmaths.ai/",
         "supportURL": "https://github.com/orsenthil/coolmaths/issues",
